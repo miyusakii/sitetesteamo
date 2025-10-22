@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3d3939;
+    color: #333;
+    text-align: center;
+    padding: 50px;
+}
+
+.buenos {
+    color: white;       /* muda a cor do texto para branco */
+    font-size: 50px;    /* opcional: tamanho da fonte */
+    line-height: 1.5;   /* opcional: espaçamento entre linhas */
+}

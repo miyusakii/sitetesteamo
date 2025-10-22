@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3d3939;
+    color: #333;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Imagem grande no topo */
+.top-image {
+    width:50%;          /* Ocupa toda a largura da tela */
+    max-height: 400px;    /* Altura máxima da imagem */
+    object-fit: cover;    /* Mantém proporção, corta se necessário */
+    display: block;
+    margin: 0 auto 20px;  /* Centraliza e adiciona espaço abaixo */
+}
+
+/* Nome MIYUSAKI */
+.nome {
+    color: rgba(236, 0, 0, 0.808);           /* Cor vermelha */
+    font-size: 30px;      /* Tamanho grande */
+    margin-top: -30px;    /* Sobe o nome em direção à imagem */
+    margin-bottom: -10px;  /* Espaço entre o nome e o próximo texto */
+}
+
+/* Contêiner do nome com GIF */
+.nome-com-gif {
+    display: flex;           
+    align-items: center;     
+    justify-content: center; 
+    gap: 10px;               
+}
+
+/* GIF */
+.gif-miyu {
+    width: 40px;             
+    height: 40px;
+    object-fit: contain;
+    margin-top: -15px;  /* ajusta para subir ou descer */
+}
+
+.boas-vindas {
+    color: white;       /* muda a cor do texto para branco */
+    font-size: 17px;    /* opcional: tamanho da fonte */
+    line-height: 1.5;   /* opcional: espaçamento entre linhas */
+}
+
+/* Botão para abrir outro site */
+.botao {
+    display: inline-block;
+    padding: 10px 20px;        /* Espaçamento interno do botão */
+    margin: 20px 0;            /* Espaço acima e abaixo */
+    background-color: rgb(236, 0, 0, 0.808);      /* Cor do botão */
+    color: white;               /* Cor do texto */
+    text-decoration: none;      /* Remove o sublinhado do link */
+    border-radius: 5px;         /* Bordas arredondadas */
+    font-weight: bold;          
+    transition: background-color 0.3s; /* Efeito suave ao passar o mouse */
+}
+
+.botao:hover {
+    background-color: darkred; /* Muda a cor ao passar o mouse */
+}
